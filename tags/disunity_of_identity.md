@@ -2,4 +2,4 @@
 
 |last_modified|title|est. idea maturity|tags
 |:---|:---|---:|:---|
-|2023-08-09|[What is it like to be NASA?](../what_is_it_like_to_be_nasa.md)|7998|[![](https://img.shields.io/badge/tag-disunity_of_identity-cd61a2)](../tags/disunity_of_identity.md) [![](https://img.shields.io/badge/tag-organization_as_entity-95c41e)](../tags/organization_as_entity.md) [![](https://img.shields.io/badge/tag-philosophy-97a75e)](../tags/philosophy.md) [![](https://img.shields.io/badge/tag-society_of_mind-6a13a1)](../tags/society_of_mind.md) [![](https://img.shields.io/badge/tag-theory_of_mind-936135)](../tags/theory_of_mind.md)|
+|2023-08-09|[What is it like to be NASA?](../what_is_it_like_to_be_nasa.md)|7998|[![](https://img.shields.io/badge/tag-disunity_of_identity-1a4fb0)](../tags/disunity_of_identity.md) [![](https://img.shields.io/badge/tag-organization_as_entity-b99596)](../tags/organization_as_entity.md) [![](https://img.shields.io/badge/tag-philosophy-5e378d)](../tags/philosophy.md) [![](https://img.shields.io/badge/tag-society_of_mind-a5fdce)](../tags/society_of_mind.md) [![](https://img.shields.io/badge/tag-theory_of_mind-93f011)](../tags/theory_of_mind.md)|
